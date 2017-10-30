@@ -1,0 +1,1 @@
+java -jar selenese-runner.jar --driver chrome --chromedriver D:/Formation/Selenium/chromedriver.exe  --set-speed 100 --screenshot-all D:/Formation/Selenium/IDE/Report --baseurl http://labacial/ --html-result D:/Formation/Selenium/IDE/Report D:/Formation/Selenium/IDE/Scenario/Sce_OrangeHRM.html
